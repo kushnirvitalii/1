@@ -1,0 +1,21 @@
+{
+  "name": "route-builder-app",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "react-native start",
+    "android": "react-native run-android",
+    "ios": "react-native run-ios",
+    "test": "echo \"No tests defined\""
+  },
+  "dependencies": {
+    "@react-navigation/native": "^6.1.6",
+    "@react-navigation/bottom-tabs": "^6.5.7",
+    "@react-native-async-storage/async-storage": "^1.17.11",
+    "react": "18.2.0",
+    "react-native": "0.72.0",
+    "@expo/vector-icons": "^13.0.0",
+    "react-native-gesture-handler": "^2.9.0",
+    "react-native-maps": "^1.9.0"
+  }
+}
